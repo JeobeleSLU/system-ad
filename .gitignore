@@ -1,0 +1,10 @@
+wp-config.php
+wp-content/updraft/
+
+wp-content/uploads/
+wp-content/cache/
+wp-content/updraft/
+wp-content/backups/
+*.zip
+*.tar
+*.log
